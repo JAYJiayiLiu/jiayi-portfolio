@@ -1,0 +1,8 @@
+.git
+.gitignore
+.vercel-home
+.local
+node_modules
+dist
+.npm-install.log
+*.log

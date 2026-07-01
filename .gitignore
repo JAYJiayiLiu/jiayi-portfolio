@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.local/
+.vercel-home/
+.vercel/
+.DS_Store
+.npm-install.log
+*.log
